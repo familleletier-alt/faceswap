@@ -6,7 +6,7 @@ load_dotenv()
 
 app = FastAPI()
 
-REPLICATE_API_TOKEN = os.getenv("REPLICATE_API_TOKEN")
+r8_hftizkf89zk = os.getenv("REPLICATE_API_TOKEN")
 
 if not REPLICATE_API_TOKEN:
     raise RuntimeError("Missing REPLICATE_API_TOKEN env var. Check your .env file.")
